@@ -1,13 +1,15 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    jwt (2.7.1)
+    base64 (0.3.0)
+    jwt (3.2.0)
+      base64
 
 PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  jwt (~> 2.0)
+  jwt (~> 3.2)
 
 BUNDLED WITH
    2.3.25

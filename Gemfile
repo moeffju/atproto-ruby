@@ -1,3 +1,3 @@
 source 'https://rubygems.org/'
 
-gem 'jwt', '~> 2.0'
+gem 'jwt', '~> 3.2'
